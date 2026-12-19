@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RYNE</title>
+    <link rel="icon" type="image/jpeg" href="Ryne.jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <nav>
+        <a>
+            <span class="logo">R</span>
+            <span>Ryne</span>
+        </a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <section class="hero">
+        <div class="content">
+            <img src="Ryne.jpeg" alt="Logo"
+                class="logo-image">
+            <h1>RYNE</h1>
+            <p>Explore my projects and learn more about me.</p>
+            <p>Welcome to my personal website! Here, you can find information about my projects, skills, and
+                experiences. Feel free to browse through the different sections and get in touch if you'd like to
+                collaborate or learn more.</p>
+            <a href="#projects" class="btn">View Projects</a>
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+    </section>
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>Learn more about my background and journey.</p>
+        <p>I’m a Computer Systems Engineering student and developer whose path started with Highschool
+            robotics—including competing in the World Robot Olympiad and the Kenya Science and Engineering Fair. That
+            hardware background shaped how I approach software today: practical, structured, and focused on real-world
+            constraints. On the web side, I build responsive sites, admin portals, and interactive prototypes using
+            HTML, CSS, JavaScript, Firebase, Supabase, and tools like Formspree and EmailJS, while also exploring Python, embedded
+            systems, and privacy-focused AI workflows.</p>
+    </section>
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <p>Check out some of my recent work.</p>
+        <div class="project-list">
+            <div class="project-item">
+                <a href="https://lugco.vercel.app/">
+                <img src="Screenshot 2026-12-19 073103.png" alt="Lugares Group Web Ecosystem">
+                </a>
+                <h3>Lugares Group Web Ecosystem</h3>
+                <p>Dual-site customer storefront and worker portal powered by Firebase Realtime Database for live updates and order/workflow management</p>
+            </div>
+            <div class="project-item">
+                <a href="https://mylove-beryl-eta.vercel.app/">
+                <img src="Screenshot 2026-12-19 073455,.png" alt="Interactive Portfolio / Blog">
+                </a>
+                <h3>Interactive Portfolio / Blog</h3>
+                <p>Custom-designed personal blog and interactive photography portfolio with responsive layout, deployed on Vercel.</p>
+            </div>
+            <div class="project-item project-item--hilltech">
+    <a href="https://hilltechmediagroups-theta.vercel.app/">
+        <img src="hill.png" alt="Media Group Web">
+    </a>
+    <h3>Media Group Web &amp; Admin Portal</h3>
+    <p>Built a responsive media website and Firebase-backed admin portal for content and workflow management. Deployment is offline/archived following an unpaid handover.</p>
+</div>
+            <div class="project-item">
+                <img src="WhatsApp Image 2026-12-19 at 08.07.11.jpeg" alt="4WD Robotics Chassis & Motor Driver">
+                <h3>4WD Robotics Chassis & Motor Driver</h3>
+                <p>Assembled a multi-wheel robotic platform with DC gear motors, battery power routing, and an L293D-style motor driver stage.</p>
+            </div>
+            <div class="project-item">
+                <img src="Gemini_Generated_Image_91791efa867a03f6.jpeg" alt="Hardware Repair & Audio Diagnostics">
+                <h3>Hardware Repair & Audio Diagnostics</h3>
+                <p>Hands-on troubleshooting and micro-soldering repair of consumer audio hardware, diagnosing broken driver leads and PCB connections.</p>
+            </div>
+             <div class="project-item">
+                <a href="https://budget-tracker-gray-delta.vercel.app/">
+                <img src="Screenshot 2026-12-19 075624.png" alt="Budget & Expense Tracker">
+                </a>
+                <h3>Personal Budget & Expense Tracker</h3>
+                <p>Lightweight vanilla HTML, CSS, and JavaScript web app for tracking daily expenses and balances without heavy frameworks or subscriptions.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Get in touch with me!</p>
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Your Name" required><br>
+            <input type="email" name="reply_to" placeholder="Your Email" required><br>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea><br>
+            <button type="submit">Send</button>
+            <p id="form-status" aria-live="polite"></p>
+        </form>
+    </section>
+    <footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <span class="logo">R</span> Ryne
+            <p>Web development, embedded systems &amp; robotics.</p>
+        </div>
+        <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2026 RYNE Limited. All rights reserved.</p>
+    </div>
+</footer>
+   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
