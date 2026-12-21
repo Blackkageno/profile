@@ -335,38 +335,35 @@ nav a:hover {
     opacity: 0.85;
 }
 @media (max-width: 640px) {
-    nav {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        padding: 12px 14px;
-        gap: 8px;
-        flex-wrap: nowrap;
+    .hero {
+        position: relative;
+        overflow: hidden;
     }
 
-    nav > a:first-child {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        white-space: nowrap;
-        flex-shrink: 0;
+    .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0 0 auto 0;
+        height: 62%;
+        background-image: url("Gemini_Generated_Image_c7b4e0b0dcb11b29.jpeg");
+        background-position: top center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        opacity: 0.22;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    .hero > * {
+        position: relative;
+        z-index: 1;
     }
 
     nav ul {
         display: flex;
-        align-items: center;
-        justify-content: flex-end;
         flex-wrap: nowrap;
         gap: 0.55rem;
-        margin: 0;
-        padding: 0;
-        list-style: none;
         font-size: 0.78rem;
-        min-width: 0;
-    }
-
-    nav ul li {
-        flex-shrink: 0;
     }
 
     nav a {
