@@ -334,3 +334,33 @@ nav a:hover {
     font-size: 0.9rem;
     opacity: 0.85;
 }
+/* Keep R badge + Ryne on one line */
+nav > a:first-child {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+@media (max-width: 640px) {
+    nav {
+        padding: 12px 16px;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-wrap: nowrap;
+        gap: 0.75rem;
+        font-size: 0.88rem;
+    }
+
+    nav a {
+        white-space: nowrap;
+    }
+
+    /* Hide the square-edged watermark on narrow phones, or fade it cleanly */
+    .hero::before {
+        display: none;
+    }
+}
