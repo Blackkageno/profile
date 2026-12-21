@@ -362,7 +362,7 @@ nav > a:first-child {
         white-space: nowrap;
     }
 
-    /* --- Centered hero background (keep as-is) --- */
+    /* --- Hero graphic tucked cleanly at the top --- */
     .hero {
         position: relative;
         overflow: hidden;
@@ -371,16 +371,17 @@ nav > a:first-child {
     .hero::before {
         content: "";
         position: absolute;
-        left: 50%;
-        top: 50%;
-        transform: translate(-50%, -50%);
-        width: min(82%, 320px);
-        aspect-ratio: 1 / 1;
+        top: 12px;
+        right: 12px;
+        left: auto;
+        transform: none;
+        width: 140px;
+        height: 140px;
         background-image: url("Gemini_Generated_Image_c7b4e0b0dcb11b29.jpeg");
-        background-position: center;
+        background-position: top right;
         background-size: contain;
         background-repeat: no-repeat;
-        opacity: 0.08;
+        opacity: 0.22;
         mix-blend-mode: normal;
         z-index: 0;
         pointer-events: none;
