@@ -344,19 +344,29 @@ nav > a:first-child {
 }
 
 @media (max-width: 640px) {
-    nav {
-        padding: 12px 14px;
-        gap: 10px;
-        flex-wrap: nowrap;
+    .hero {
+        position: relative;
+        overflow: hidden;
     }
 
-    nav ul {
-        flex-wrap: nowrap;
-        gap: 0.7rem;
-        font-size: 0.85rem;
+    .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        right: 0;
+        background-position: center;
+        background-size: cover; /* swap to 'contain' if it crops too much */
+        background-repeat: no-repeat;
+        opacity: 0.1; /* lower to 0.06–0.08 if text feels busy */
+        z-index: 0;
+        pointer-events: none;
     }
 
-    nav a {
-        white-space: nowrap;
+    /* Keep hero text and button crisp above the background */
+    .hero > * {
+        position: relative;
+        z-index: 1;
     }
 }
