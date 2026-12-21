@@ -334,7 +334,35 @@ nav a:hover {
     font-size: 0.9rem;
     opacity: 0.85;
 }
+/* Keep R badge + Ryne together on all screen sizes */
+nav > a:first-child {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
 @media (max-width: 640px) {
+    /* --- Nav bar fix --- */
+    nav {
+        padding: 12px 14px;
+        gap: 10px;
+        flex-wrap: nowrap;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 0.7rem;
+        font-size: 0.85rem;
+    }
+
+    nav a {
+        white-space: nowrap;
+    }
+
+    /* --- Centered hero background (keep as-is) --- */
     .hero {
         position: relative;
         overflow: hidden;
